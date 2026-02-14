@@ -1,0 +1,59 @@
+2026-02-14 21:25:20,130 - FinanceTracker - INFO - Logging initialized.
+2026-02-14 21:25:20,130 - FinanceTracker - INFO - Initializing database...
+2026-02-14 21:25:20,652 - FinanceTracker - INFO - Executed script: F:\projects\fintrack\finance_tracker\core\schema.sql
+2026-02-14 21:25:20,652 - FinanceTracker - INFO - Database initialized successfully.
+{"timestamp": "2026-02-14T21:53:57.262945", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T21:54:12.912441", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T21:54:13.632216", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: Force Rollback", "module": "database", "line": 30}
+{"timestamp": "2026-02-14T21:54:14.119402", "level": "INFO", "logger": "finance_tracker.antigravity.plugin_loader", "message": "Loaded plugin: mock_plugin", "module": "plugin_loader", "line": 42}
+{"timestamp": "2026-02-14T21:55:06.059886", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T21:55:06.725743", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: Force Rollback", "module": "database", "line": 30}
+{"timestamp": "2026-02-14T21:55:06.825286", "level": "INFO", "logger": "finance_tracker.antigravity.engine", "message": "Antigravity Engine initialized.", "module": "engine", "line": 25}
+{"timestamp": "2026-02-14T21:55:06.828734", "level": "INFO", "logger": "finance_tracker.antigravity.engine", "message": "Antigravity Engine initialized.", "module": "engine", "line": 25}
+{"timestamp": "2026-02-14T21:55:06.829776", "level": "INFO", "logger": "finance_tracker.antigravity.engine", "message": "Starting Antigravity Engine...", "module": "engine", "line": 29}
+{"timestamp": "2026-02-14T21:55:06.919184", "level": "INFO", "logger": "finance_tracker.antigravity.plugin_loader", "message": "Loaded plugin: mock_plugin", "module": "plugin_loader", "line": 42}
+{"timestamp": "2026-02-14T21:55:56.083692", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T21:55:56.717674", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: Force Rollback", "module": "database", "line": 30}
+{"timestamp": "2026-02-14T21:55:56.744520", "level": "INFO", "logger": "finance_tracker", "message": "Executed script: C:\\Users\\amans\\AppData\\Local\\Temp\\pytest-of-amans\\pytest-2\\test_execute_script0\\test_script.sql", "module": "database", "line": 44}
+{"timestamp": "2026-02-14T21:55:56.750523", "level": "ERROR", "logger": "finance_tracker", "message": "Schema file not found: non_existent.sql", "module": "database", "line": 38}
+{"timestamp": "2026-02-14T21:55:56.754925", "level": "INFO", "logger": "finance_tracker.antigravity.engine", "message": "Antigravity Engine initialized.", "module": "engine", "line": 25}
+{"timestamp": "2026-02-14T21:55:56.757762", "level": "INFO", "logger": "finance_tracker.antigravity.engine", "message": "Antigravity Engine initialized.", "module": "engine", "line": 25}
+{"timestamp": "2026-02-14T21:55:56.758838", "level": "INFO", "logger": "finance_tracker.antigravity.engine", "message": "Starting Antigravity Engine...", "module": "engine", "line": 29}
+{"timestamp": "2026-02-14T21:55:56.836188", "level": "INFO", "logger": "finance_tracker.antigravity.plugin_loader", "message": "Loaded plugin: mock_plugin", "module": "plugin_loader", "line": 42}
+{"timestamp": "2026-02-14T21:58:29.276814", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T21:58:29.277866", "level": "INFO", "logger": "finance_tracker", "message": "Initializing database...", "module": "database", "line": 52}
+{"timestamp": "2026-02-14T21:58:29.556347", "level": "INFO", "logger": "finance_tracker", "message": "Executed script: finance_tracker\\core\\schema.sql", "module": "database", "line": 48}
+{"timestamp": "2026-02-14T21:58:29.605003", "level": "INFO", "logger": "finance_tracker", "message": "Database initialized successfully.", "module": "database", "line": 54}
+{"timestamp": "2026-02-14T21:59:59.565569", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:00:01.671427", "level": "INFO", "logger": "demo", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:01:00.758039", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:01:01.334506", "level": "INFO", "logger": "demo", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:01:01.889812", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:01:01.891842", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:01:46.211894", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:01:46.821362", "level": "INFO", "logger": "demo", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:01:47.007553", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:02:15.512882", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:02:16.195175", "level": "INFO", "logger": "demo", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:02:16.437980", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:02:16.440093", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:03:38.454715", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:03:39.208041", "level": "INFO", "logger": "demo", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:03:39.393773", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:03:39.396015", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:04:49.619839", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:04:50.199156", "level": "INFO", "logger": "demo", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:04:52.012699", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:04:52.015520", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:04:58.917037", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:05:27.660672", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:05:42.473709", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:05:43.069970", "level": "INFO", "logger": "demo", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:05:43.256437", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:05:43.260214", "level": "ERROR", "logger": "finance_tracker", "message": "Database transaction failed: no such table: budgets", "module": "database", "line": 34}
+{"timestamp": "2026-02-14T22:07:06.956958", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:07:06.957973", "level": "INFO", "logger": "finance_tracker", "message": "Initializing database...", "module": "database", "line": 52}
+{"timestamp": "2026-02-14T22:07:08.835610", "level": "INFO", "logger": "finance_tracker", "message": "Executed script: F:\\projects\\fintrack\\finance_tracker\\core\\schema.sql", "module": "database", "line": 48}
+{"timestamp": "2026-02-14T22:07:08.884250", "level": "INFO", "logger": "finance_tracker", "message": "Database initialized successfully.", "module": "database", "line": 54}
+{"timestamp": "2026-02-14T22:07:25.296994", "level": "INFO", "logger": "finance_tracker", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
+{"timestamp": "2026-02-14T22:07:25.989707", "level": "INFO", "logger": "demo", "message": "Advanced Logging System Initialized.", "module": "logger", "line": 64}
