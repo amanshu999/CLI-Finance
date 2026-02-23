@@ -44,7 +44,7 @@ graph TD
 
 1. **Clone the repository**
    ```bash
-   git clone <https://github.com/amanshu999/CLI-Finance.git>
+   git clone https://github.com/amanshu999/CLI-Finance.git
    cd fintrack
    ```
 
