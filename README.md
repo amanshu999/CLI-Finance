@@ -112,7 +112,7 @@ def check_anomaly(event):
 ```
 Just create a new `.py` file with a `setup(dispatcher)` function!
 
-## 🧪 Testing
+## 🧪 Testing...
 
 The project maintains **90% code coverage**.
 
